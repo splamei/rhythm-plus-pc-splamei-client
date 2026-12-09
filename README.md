@@ -40,8 +40,8 @@ Rhythm Plus is a web-based vertical scrolling rhythm game (VSRG), you can make, 
 
 - Intel Core i5 10th Gen or AMD Ryzen 5 3600
 - GeForce RTX 4060, Radeon RX 6600 or Intel HD Graphics
-- 2GB RAM or more
-- Windows 10 or Debian 12
+- 8GB RAM or more
+- Windows 11 or Debian 13
 
 ## Installation
 
