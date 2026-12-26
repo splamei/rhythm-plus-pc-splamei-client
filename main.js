@@ -561,7 +561,7 @@ async function fetchUrl(url)
 {
     try
     {
-        const response = await net.fetch(url);
+        const response = await net.fetch(url, { cache: "no-store" });
 
         if (!response.ok)
         {
